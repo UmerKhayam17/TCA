@@ -4,13 +4,17 @@ import {
   Calculator, FlaskConical, Globe, Code, ShieldCheck, HeartHandshake, ArrowRight,
 } from "lucide-react";
 import SEO from "@/components/SEO";
-import Hero from "@/components/Hero";
+import HeroSlider from "@/components/HeroSlider";
 import SectionHeading from "@/components/SectionHeading";
 import InstitutionCard from "@/components/InstitutionCard";
 import ProgramCard from "@/components/ProgramCard";
 import TestimonialCard from "@/components/TestimonialCard";
+import EventCard from "@/components/EventCard";
+import BlogCard from "@/components/BlogCard";
+import SwipeRow from "@/components/SwipeRow";
 import { Button } from "@/components/ui/button";
 import { institutions } from "@/data/institutions";
+import { events, blogs } from "@/data/highlights";
 
 const whyUs = [
   { icon: Trophy, title: "Proven Results", description: "Consistent board toppers and high MDCAT/ECAT acceptance rates year after year." },
@@ -43,7 +47,7 @@ const Index = () => {
         title="The Concept Educational System — School · College · Academy in Islamabad"
         description="The Concept Educational System brings together a trusted School, College, and Academy under one brand — nurturing students from foundation years to MDCAT, ECAT, O/A Levels and CSS success."
       />
-      <Hero />
+      <HeroSlider />
 
       {/* About overview */}
       <section className="py-20 md:py-28">
@@ -142,8 +146,22 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Testimonials */}
+      {/* Upcoming Events — slider */}
       <section className="py-20 md:py-28">
+        <div className="container">
+          <SectionHeading
+            eyebrow="Campus Life"
+            title="Upcoming events & milestones."
+            description="From sports galas to mock-test marathons — moments that shape character beyond the classroom."
+          />
+          <SwipeRow ariaLabel="Upcoming events">
+            {events.map((e) => <EventCard key={e.title} event={e} />)}
+          </SwipeRow>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-20 md:py-28 bg-secondary">
         <div className="container">
           <SectionHeading
             eyebrow="Voices of The Concept"
@@ -154,6 +172,20 @@ const Index = () => {
               <TestimonialCard key={t.name} {...t} index={i} />
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Blog / Insights — slider */}
+      <section className="py-20 md:py-28">
+        <div className="container">
+          <SectionHeading
+            eyebrow="From the Concept Journal"
+            title="Insights, guides & student stories."
+            description="Practical advice from our mentors and admissions team — written to help students and parents make better decisions."
+          />
+          <SwipeRow ariaLabel="Latest blog posts">
+            {blogs.map((b) => <BlogCard key={b.title} post={b} />)}
+          </SwipeRow>
         </div>
       </section>
 

@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
+import AnnouncementBar from "./AnnouncementBar";
 
 const navLinks = [
   { to: "/", label: "Home" },
@@ -40,10 +41,18 @@ const Navbar = () => {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-smooth ${
-        scrolled ? "bg-background/95 backdrop-blur-md shadow-card" : "bg-background/80 backdrop-blur-sm"
+      className={`fixed top-0 inset-x-0 z-50 transition-spring ${
+        scrolled ? "bg-background/95 backdrop-blur-md shadow-card" : "bg-background/85 backdrop-blur-sm"
       }`}
     >
+      {/* Top sliding announcement ticker — hidden once user scrolls */}
+      <div
+        className={`overflow-hidden transition-[max-height,opacity] duration-500 ${
+          scrolled ? "max-h-0 opacity-0" : "max-h-12 opacity-100"
+        }`}
+      >
+        <AnnouncementBar />
+      </div>
       <div className="container flex items-center justify-between h-20">
         <Link to="/" className="flex items-center gap-3 group">
           <img src={logo} alt="The Concept Educational System logo" className="h-12 w-auto" width={120} height={48} />
