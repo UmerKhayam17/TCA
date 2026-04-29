@@ -71,24 +71,40 @@ export default {
         "accordion-down": { from: { height: "0" }, to: { height: "var(--radix-accordion-content-height)" } },
         "accordion-up": { from: { height: "var(--radix-accordion-content-height)" }, to: { height: "0" } },
         "fade-up": {
-          "0%": { opacity: "0", transform: "translateY(20px)" },
+          "0%": { opacity: "0", transform: "translateY(24px)" },
           "100%": { opacity: "1", transform: "translateY(0)" },
         },
-        "fade-in": {
-          "0%": { opacity: "0" },
-          "100%": { opacity: "1" },
+        "fade-in": { "0%": { opacity: "0" }, "100%": { opacity: "1" } },
+        "fade-in-slow": { "0%": { opacity: "0" }, "100%": { opacity: "1" } },
+        "scale-in": {
+          "0%": { opacity: "0", transform: "scale(0.96)" },
+          "100%": { opacity: "1", transform: "scale(1)" },
         },
-        "shimmer": {
-          "0%, 100%": { opacity: "0.6" },
-          "50%": { opacity: "1" },
+        "shimmer": { "0%, 100%": { opacity: "0.6" }, "50%": { opacity: "1" } },
+        "ken-burns": {
+          "0%": { transform: "scale(1.05) translate(0,0)" },
+          "100%": { transform: "scale(1.18) translate(-1.5%, -1%)" },
+        },
+        "marquee": {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
+        "float": {
+          "0%, 100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-8px)" },
         },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
-        "fade-up": "fade-up 0.7s cubic-bezier(0.4, 0, 0.2, 1) both",
+        "fade-up": "fade-up 0.9s cubic-bezier(0.22, 1, 0.36, 1) both",
         "fade-in": "fade-in 0.8s ease-out both",
+        "fade-in-slow": "fade-in-slow 1.4s ease-out both",
+        "scale-in": "scale-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both",
         "shimmer": "shimmer 3s ease-in-out infinite",
+        "ken-burns": "ken-burns 9s ease-out both",
+        "marquee": "marquee 35s linear infinite",
+        "float": "float 6s ease-in-out infinite",
       },
     },
   },
