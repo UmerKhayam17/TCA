@@ -4,13 +4,17 @@ import {
   Calculator, FlaskConical, Globe, Code, ShieldCheck, HeartHandshake, ArrowRight,
 } from "lucide-react";
 import SEO from "@/components/SEO";
-import Hero from "@/components/Hero";
+import HeroSlider from "@/components/HeroSlider";
 import SectionHeading from "@/components/SectionHeading";
 import InstitutionCard from "@/components/InstitutionCard";
 import ProgramCard from "@/components/ProgramCard";
 import TestimonialCard from "@/components/TestimonialCard";
+import EventCard from "@/components/EventCard";
+import BlogCard from "@/components/BlogCard";
+import SwipeRow from "@/components/SwipeRow";
 import { Button } from "@/components/ui/button";
 import { institutions } from "@/data/institutions";
+import { events, blogs } from "@/data/highlights";
 
 const whyUs = [
   { icon: Trophy, title: "Proven Results", description: "Consistent board toppers and high MDCAT/ECAT acceptance rates year after year." },
