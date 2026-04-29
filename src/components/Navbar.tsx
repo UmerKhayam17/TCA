@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from "react-router-dom";
 import { Menu, X, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo.png";
+import AnnouncementBar from "./AnnouncementBar";
 
 const navLinks = [
   { to: "/", label: "Home" },
