@@ -47,7 +47,7 @@ const Index = () => {
         title="The Concept Educational System — School · College · Academy in Islamabad"
         description="The Concept Educational System brings together a trusted School, College, and Academy under one brand — nurturing students from foundation years to MDCAT, ECAT, O/A Levels and CSS success."
       />
-      <Hero />
+      <HeroSlider />
 
       {/* About overview */}
       <section className="py-20 md:py-28">
