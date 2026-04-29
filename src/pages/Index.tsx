@@ -146,8 +146,22 @@ const Index = () => {
         </div>
       </section>
 
-      {/* Testimonials */}
+      {/* Upcoming Events — slider */}
       <section className="py-20 md:py-28">
+        <div className="container">
+          <SectionHeading
+            eyebrow="Campus Life"
+            title="Upcoming events & milestones."
+            description="From sports galas to mock-test marathons — moments that shape character beyond the classroom."
+          />
+          <SwipeRow ariaLabel="Upcoming events">
+            {events.map((e) => <EventCard key={e.title} event={e} />)}
+          </SwipeRow>
+        </div>
+      </section>
+
+      {/* Testimonials */}
+      <section className="py-20 md:py-28 bg-secondary">
         <div className="container">
           <SectionHeading
             eyebrow="Voices of The Concept"
@@ -158,6 +172,20 @@ const Index = () => {
               <TestimonialCard key={t.name} {...t} index={i} />
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Blog / Insights — slider */}
+      <section className="py-20 md:py-28">
+        <div className="container">
+          <SectionHeading
+            eyebrow="From the Concept Journal"
+            title="Insights, guides & student stories."
+            description="Practical advice from our mentors and admissions team — written to help students and parents make better decisions."
+          />
+          <SwipeRow ariaLabel="Latest blog posts">
+            {blogs.map((b) => <BlogCard key={b.title} post={b} />)}
+          </SwipeRow>
         </div>
       </section>
 
