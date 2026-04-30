@@ -149,6 +149,33 @@ const About = () => (
         </div>
       </div>
     </section>
+
+    {/* Why Choose The Concept Academy */}
+    <section className="py-20 md:py-28 bg-secondary">
+      <div className="container">
+        <SectionHeading
+          eyebrow="The Concept Advantage"
+          title="Why parents and students choose The Concept Academy."
+          description="Six concrete reasons our students consistently outperform — every batch, every board, every entry test."
+        />
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {whyUs.map((w, i) => (
+            <article
+              key={w.title}
+              className="group relative bg-card rounded-2xl p-7 border border-border shadow-card hover:shadow-elegant hover:-translate-y-1 transition-smooth animate-fade-up overflow-hidden"
+              style={{ animationDelay: `${i * 80}ms` }}
+            >
+              <div className="absolute -top-10 -right-10 h-32 w-32 rounded-full bg-gold-gradient opacity-10 group-hover:opacity-20 transition-smooth" />
+              <div className="relative h-12 w-12 rounded-xl bg-primary/10 grid place-items-center mb-5 group-hover:bg-gold-gradient transition-smooth">
+                <w.icon className="h-6 w-6 text-primary group-hover:text-accent-foreground transition-smooth" />
+              </div>
+              <h3 className="relative font-display text-xl font-bold text-primary mb-2">{w.title}</h3>
+              <p className="relative text-muted-foreground leading-relaxed text-sm">{w.text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
   </>
 );
 
