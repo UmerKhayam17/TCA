@@ -10,6 +10,7 @@ import InstitutionPage from "./pages/InstitutionPage.tsx";
 import Admissions from "./pages/Admissions.tsx";
 import Programs from "./pages/Programs.tsx";
 import Faculty from "./pages/Faculty.tsx";
+import Achievements from "./pages/Achievements.tsx";
 import Contact from "./pages/Contact.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
@@ -29,6 +30,7 @@ const App = () => (
             <Route path="/programs" element={<Programs />} />
             <Route path="/admissions" element={<Admissions />} />
             <Route path="/faculty" element={<Faculty />} />
+            <Route path="/achievements" element={<Achievements />} />
             <Route path="/contact" element={<Contact />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
