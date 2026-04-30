@@ -1,8 +1,41 @@
-import { Target, Eye, Heart } from "lucide-react";
+import { Target, Eye, Heart, BookOpenCheck, Users2, LineChart, ShieldCheck, GraduationCap, Sparkles } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHeader from "@/components/PageHeader";
 import SectionHeading from "@/components/SectionHeading";
 import ceo from "@/assets/ceo.jpg";
+
+const whyUs = [
+  {
+    icon: BookOpenCheck,
+    title: "Result-Driven Curriculum",
+    text: "Every course is reverse-engineered from the latest MDCAT, ECAT, NUST, NET, ETEA, GRE and FAST entry tests — so students study exactly what wins marks.",
+  },
+  {
+    icon: Users2,
+    title: "Personal Mentorship",
+    text: "Small batches, named mentors and one-to-one doubt-clearing sessions ensure no student drifts unseen — a level of attention impossible at mega-academies.",
+  },
+  {
+    icon: LineChart,
+    title: "Weekly Performance Analytics",
+    text: "Full-length mocks every week with detailed score reports, percentile rankings and chapter-wise weakness mapping shared with both student and parent.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Disciplined, Safe Environment",
+    text: "Monitored campuses, vetted faculty and a culture of mutual respect — a place parents trust and students feel genuinely at home in.",
+  },
+  {
+    icon: GraduationCap,
+    title: "Proven Alumni Network",
+    text: "Five thousand-plus graduates now studying at AKU, KEMU, NUST, GIKI, FAST, LUMS, QAU and across the world's leading universities.",
+  },
+  {
+    icon: Sparkles,
+    title: "Top-Tier Academic Council",
+    text: "Curriculum and pedagogy guided by an Academic Council of senior educators, subject heads and exam-board specialists.",
+  },
+];
 
 const About = () => (
   <>
