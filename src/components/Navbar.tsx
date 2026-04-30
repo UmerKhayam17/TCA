@@ -18,6 +18,7 @@ const navLinks = [
   },
   { to: "/programs", label: "Programs" },
   { to: "/faculty", label: "Faculty" },
+  { to: "/achievements", label: "Achievers" },
   { to: "/contact", label: "Contact" },
 ];
 

@@ -1,8 +1,41 @@
-import { Target, Eye, Heart } from "lucide-react";
+import { Target, Eye, Heart, BookOpenCheck, Users2, LineChart, ShieldCheck, GraduationCap, Sparkles } from "lucide-react";
 import SEO from "@/components/SEO";
 import PageHeader from "@/components/PageHeader";
 import SectionHeading from "@/components/SectionHeading";
 import ceo from "@/assets/ceo.jpg";
+
+const whyUs = [
+  {
+    icon: BookOpenCheck,
+    title: "Result-Driven Curriculum",
+    text: "Every course is reverse-engineered from the latest MDCAT, ECAT, NUST, NET, ETEA, GRE and FAST entry tests — so students study exactly what wins marks.",
+  },
+  {
+    icon: Users2,
+    title: "Personal Mentorship",
+    text: "Small batches, named mentors and one-to-one doubt-clearing sessions ensure no student drifts unseen — a level of attention impossible at mega-academies.",
+  },
+  {
+    icon: LineChart,
+    title: "Weekly Performance Analytics",
+    text: "Full-length mocks every week with detailed score reports, percentile rankings and chapter-wise weakness mapping shared with both student and parent.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Disciplined, Safe Environment",
+    text: "Monitored campuses, vetted faculty and a culture of mutual respect — a place parents trust and students feel genuinely at home in.",
+  },
+  {
+    icon: GraduationCap,
+    title: "Proven Alumni Network",
+    text: "Five thousand-plus graduates now studying at AKU, KEMU, NUST, GIKI, FAST, LUMS, QAU and across the world's leading universities.",
+  },
+  {
+    icon: Sparkles,
+    title: "Top-Tier Academic Council",
+    text: "Curriculum and pedagogy guided by an Academic Council of senior educators, subject heads and exam-board specialists.",
+  },
+];
 
 const About = () => (
   <>
@@ -113,6 +146,33 @@ const About = () => (
             <div className="font-display text-xl font-bold text-primary">Mian Imran Khaliq</div>
             <div className="text-sm text-muted-foreground">Chief Executive Officer · The Concept Educational System</div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    {/* Why Choose The Concept Academy */}
+    <section className="py-20 md:py-28 bg-secondary">
+      <div className="container">
+        <SectionHeading
+          eyebrow="The Concept Advantage"
+          title="Why parents and students choose The Concept Academy."
+          description="Six concrete reasons our students consistently outperform — every batch, every board, every entry test."
+        />
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          {whyUs.map((w, i) => (
+            <article
+              key={w.title}
+              className="group relative bg-card rounded-2xl p-7 border border-border shadow-card hover:shadow-elegant hover:-translate-y-1 transition-smooth animate-fade-up overflow-hidden"
+              style={{ animationDelay: `${i * 80}ms` }}
+            >
+              <div className="absolute -top-10 -right-10 h-32 w-32 rounded-full bg-gold-gradient opacity-10 group-hover:opacity-20 transition-smooth" />
+              <div className="relative h-12 w-12 rounded-xl bg-primary/10 grid place-items-center mb-5 group-hover:bg-gold-gradient transition-smooth">
+                <w.icon className="h-6 w-6 text-primary group-hover:text-accent-foreground transition-smooth" />
+              </div>
+              <h3 className="relative font-display text-xl font-bold text-primary mb-2">{w.title}</h3>
+              <p className="relative text-muted-foreground leading-relaxed text-sm">{w.text}</p>
+            </article>
+          ))}
         </div>
       </div>
     </section>

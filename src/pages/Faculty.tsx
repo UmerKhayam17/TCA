@@ -59,6 +59,36 @@ const Faculty = () => (
       description="Behind every result is a teacher who cared. Meet the leadership and faculty members who make our institutions what they are."
     />
 
+    {/* Academic Council band */}
+    <section className="py-16 md:py-20 bg-primary text-primary-foreground relative overflow-hidden">
+      <div className="absolute inset-0 opacity-[0.06] [background-image:radial-gradient(circle_at_1px_1px,white_1px,transparent_0)] [background-size:24px_24px]" />
+      <div className="container relative grid lg:grid-cols-3 gap-10 items-center">
+        <div className="lg:col-span-2">
+          <span className="inline-block text-xs uppercase tracking-[0.25em] text-accent font-semibold mb-3">
+            Academic Council
+          </span>
+          <h2 className="font-display text-3xl md:text-4xl font-bold mb-4 text-balance">
+            A council of senior educators guiding every classroom decision.
+          </h2>
+          <p className="text-primary-foreground/80 leading-relaxed max-w-2xl">
+            Our Academic Council brings together principals, subject heads, board examiners and entry-test specialists. Together they review syllabi, set assessment standards and mentor teaching staff — ensuring that what happens in our classrooms reflects the very best in modern pedagogy.
+          </p>
+        </div>
+        <div className="grid grid-cols-3 gap-6">
+          {[
+            ["40+", "Senior Educators"],
+            ["12+", "Subject Heads"],
+            ["20+", "Years Avg. Experience"],
+          ].map(([n, l]) => (
+            <div key={l} className="text-center">
+              <div className="font-display text-3xl md:text-4xl font-bold text-accent">{n}</div>
+              <div className="text-[11px] uppercase tracking-wider text-primary-foreground/70 mt-1">{l}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
     <div className="py-20 md:py-28 space-y-20">
       {groups.map((g) => (
         <section key={g.title} className="container">
